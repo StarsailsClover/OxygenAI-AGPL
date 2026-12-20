@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1280" viewBox="0 0 1280 1280" role="img" aria-label="Oxygen AI">
+  <title>Oxygen AI — dark on light backgrounds</title>
+  <desc>Oxygen AI double-ring device mark. Copyright (c) 2026 OxygenAI Lab / StarsailsClover. Use is permitted only as provided in OXYAGPL-1.0 section 4A.4 and brand/BRAND.md; all other rights reserved.</desc>
+  <metadata><![CDATA[
+Copyright (c) 2026 OxygenAI Lab / StarsailsClover. All rights reserved except as granted in OXYAGPL-1.0.
+SPDX-License-Identifier: LicenseRef-OXYAGPL-1.0
+Trademark notice: "OxygenAI" and the double-ring device are marks of the Licensor; no licence is granted except for the attribution required by section 4A.4.
+Permitted use: attribution required by OXYAGPL-1.0 section 4A.4; visual rules in brand/BRAND.md.
+  ]]></metadata>
+  <path fill="#111111" fill-rule="evenodd" d="M908.6 903.6 C865.39 944.3 813.67 999.09 722.59 1027.14 C580.62 1070.86 441.14 1019.6 359.26 935.74 C275.4 853.86 224.14 714.38 267.86 572.41 C295.91 481.33 350.7 429.61 391.4 386.4 C434.61 345.7 486.33 290.91 577.41 262.86 C719.38 219.14 858.86 270.4 940.74 354.26 C1024.6 436.14 1075.86 575.62 1032.14 717.59 C1004.09 808.67 949.3 860.39 908.6 903.6 Z
+         M295.73 678.3 A320.97 320.97 0 1 0 937.67 678.3 A320.97 320.97 0 1 0 295.73 678.3 Z
+         M549.42 320.29 A321.22 321.22 0 0 1 976.07 745.06 A363.95 363.95 0 0 0 549.42 320.29 Z
+         M339.91 678.3 A276.79 276.79 0 1 0 893.49 678.3 A276.79 276.79 0 1 0 339.91 678.3 Z
+         M804.26 810.02 C793.41 816.37 777.3 826.79 744.32 836.05 C714.5 844.43 682.45 844.32 660.44 842.84 C631.86 840.93 571.45 828.32 519.02 775.98 C466.68 723.55 454.07 663.14 452.16 634.56 C450.68 612.55 450.57 580.5 458.95 550.68 C468.21 517.7 478.63 501.59 484.98 490.74 A30 30 0 0 1 495.74 479.98 C506.59 473.63 522.7 463.21 555.68 453.95 C585.5 445.57 617.55 445.68 639.56 447.16 C668.14 449.07 728.55 461.68 780.98 514.02 C833.32 566.45 845.93 626.86 847.84 655.44 C849.32 677.45 849.43 709.5 841.05 739.32 C831.79 772.3 821.37 788.41 815.02 799.26 A30 30 0 0 1 804.26 810.02 Z
+         M708.32 891.73 A232.264 232.264 0 0 1 405.01 582.72 C414.22 595.35 390.41 661.3 449.69 759.32 C466.48 787.09 515.86 852.22 609.61 878.86 C671.82 896.54 703.75 883.6 708.32 891.73 Z"/>
+</svg>

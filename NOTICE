@@ -1,0 +1,28 @@
+OXYAGPL-1.0 — NOTICE
+
+Copyright (c) 2026 OxygenAI Lab / StarsailsClover. All rights reserved
+except as expressly granted in LICENSE.
+
+Designated address, for LICENSE §22.1:
+
+  Notifications, charter negotiation requests, statements under §13.3,
+  and legal process:
+      huangjianzhe@oxygenai.top
+
+Machine-readable reservation of rights (LICENSE §5.3, §11.1):
+
+  tdm-reservation: 1
+  tdm-policy: https://github.com/StarsailsClover/AGPL-NoAnthropic/blob/main/POLICY.md
+  SPDX-License-Identifier: LicenseRef-OXYAGPL-1.0
+
+Charter register (LICENSE §4B.3):
+
+  CHARTERS.md
+
+Brand file (LICENSE §4A.10):
+
+  brand/BRAND.md, brand/OxygenAILogo-white.svg, brand/OxygenAILogo-dark.svg,
+  brand/BRAND.sha256
+
+A copy in hand is not a commercial licence. Commercial use requires a
+charter issued by the Licensor after negotiation (LICENSE §4B).
