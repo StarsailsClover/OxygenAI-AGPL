@@ -1,7 +1,7 @@
-OXYAGPL-1.0
+OxygenAI-AGPL-1.0 — SOURCE-AVAILABLE EDITION
 Oxygen Protective License for Software, Works, and Source-Available Products
-Version 1.0 — 2026-12-21
-SPDX-License-Identifier: LicenseRef-OXYAGPL-1.0
+Version 1.0 (Source-Available Edition, OxygenAI-AGPL-1.0-SA) — 2026-12-21
+SPDX-License-Identifier: LicenseRef-OxygenAI-AGPL-1.0-SA
 
 Copyright (c) 2026 OxygenAI Lab / StarsailsClover. All rights reserved
 except as expressly granted below.
@@ -9,14 +9,25 @@ except as expressly granted below.
 STRUCTURE
 
   PART I     Scope, definitions, and the sibling instrument.
-  PART II    Software: an AGPL-3.0 based copyleft grant.
+  PART II    Software: an AGPL-3.0 based copyleft grant, with an
+             individual / non-commercial closed-source permission and
+             charter-only commercial use.
   PART III   Written works and other non-code material: reserved rights
              with a narrow, defined grant.
   PART IV    The exclusion and the training ban, shared with the sibling.
-  PART V     Interoperability with AGPLNA-3.1.
+  PART V     Interoperability with AGPLNA-3.1 and the Source-Unavailable
+             Edition.
   PART VI    Contributions, records, and the policy layer.
   PART VII   GNU AGPL-3.0, reproduced verbatim and contiguous.
   PART VIII  General.
+
+COMPANION EDITION
+
+  OxygenAI-AGPL-1.0 has two editions under one family name and one
+  exclusion core: this Source-Available Edition (SA), for Software
+  published in source form; and the Source-Unavailable Edition (SU), for
+  Software distributed only in binary or hosted form. Each edition governs
+  the material published under it. See Section 18.
 
 REVISION HISTORY
 
@@ -25,6 +36,9 @@ REVISION HISTORY
   rev.2  2026-12-21  Section 4B: commercial use reserved to Charters;
                      brand file, CHARTERS.md, NOTICE added.
   rev.1  2026-12-21  First text: PART I to PART VIII.
+  rename 2026-12-21  Renamed from OXYAGPL-1.0 to OxygenAI-AGPL-1.0,
+                     Source-Available Edition (OxygenAI-AGPL-1.0-SA);
+                     companion Source-Unavailable Edition published.
 
 WHAT THIS IS
 
@@ -390,7 +404,7 @@ PART II — SOFTWARE
         scope, is signed or otherwise authenticated by the Licensor, and
         is entered in the Charter Register. The Charter Register is
         published at
-        <https://github.com/StarsailsClover/OXYAGPL/blob/main/CHARTERS.md>
+        <https://github.com/StarsailsClover/OxygenAI-AGPL/blob/main/CHARTERS.md>
         and in the `CHARTERS.md` file of this repository, which records
         for each Charter the serial number, the grantee, the scope in
         summary, the issue date, and the digest of the instrument. A
@@ -461,7 +475,7 @@ PART II — SOFTWARE
        carry: `tdm-reservation: 1`; a `tdm-policy` reference conforming
        to the W3C TDM Reservation Protocol; `ai.txt` or equivalent agent
        directives; `robots.txt` rules naming known excluded user agents;
-       `SPDX-License-Identifier: LicenseRef-OXYAGPL-1.0` in file headers
+       `SPDX-License-Identifier: LicenseRef-OxygenAI-AGPL-1.0-SA` in file headers
        and package manifests; and the digest of the policy layer version
        in force. Failure to deploy these signs is not a defence for any
        person and grants no rights.
@@ -822,44 +836,48 @@ PART IV — THE EXCLUSION AND THE TRAINING BAN
          carried out without a Charter; Section 4B.6 governs the last.
 
 ======================================================================
-PART V — INTEROPERABILITY WITH AGPLNA-3.1
+PART V — INTEROPERABILITY WITH AGPLNA-3.1 AND THE COMPANION EDITION
 ======================================================================
 
-18. THE PAIR.
+18. THE FAMILY.
 
-    18.1 Shared core. This license and AGPLNA-3.1 are drafted as a pair.
-        The excluded-party concept, the access-event trigger, the
+    18.1 Shared core. This edition (SA), the Source-Unavailable Edition
+        (SU, OxygenAI-AGPL-1.0-SU), and AGPLNA-3.1 are drafted as one
+        family. The excluded-party concept, the access-event trigger, the
         evidence standard, and the risk list are intended to be read
-        identically in both. A person excluded under either is excluded
-        under both, and a finding that satisfies either instrument's
-        evidence standard satisfies the other's.
+        identically in all three. A person excluded under any one is
+        excluded under all three, and a finding that satisfies one
+        instrument's evidence standard satisfies the others'.
 
-    18.2 Division of labour, not stacking. The two instruments are not
+    18.2 Division of labour, not stacking. The three instruments are not
         cumulative conditions on the same act. Where material is
-        distributed under this document, this document governs it; where
-        material is distributed under the Sibling Instrument, that
-        instrument governs it. Nothing in either adds a condition to a
-        right granted by the other.
+        distributed under this edition, this edition governs it; where
+        material is distributed under the SU edition, that edition governs
+        it; where material is distributed under the Sibling Instrument,
+        that instrument governs it. Nothing in one adds a condition to a
+        right granted by another.
 
-    18.3 Dual-licensed material. Where a single file or page is
-        distributed under both, this document prevails, being the more
-        specific instrument for Oxygen material. A licensee that complies
-        with this document is not additionally required to comply with
-        the Sibling Instrument as to that material.
+    18.3 Dual-distributed material. Where the same material is
+        distributed under this edition and under the Sibling Instrument,
+        this edition prevails, being the more specific instrument for
+        Oxygen material. A licensee that complies with this edition is not
+        additionally required to comply with the Sibling Instrument as to
+        that material.
 
     18.4 One finding, one recovery. Evidence and determinations are
-        portable between the two instruments. Remedies are not
-        duplicated: a recovery under one bars a second recovery for the
-        same act under the other.
+        portable among the three instruments. Remedies are not duplicated:
+        a recovery under one bars a second recovery for the same act under
+        another.
 
-    18.5 Divergence. If a later revision of either instrument would
-        narrow the exclusion as applied to this Material, the version in
-        force at the time of the act governs, and Section 7 applies.
+    18.5 Divergence. If a later revision of any instrument would narrow
+        the exclusion as applied to this Material, the version in force at
+        the time of the act governs, and Section 7 applies.
 
-    18.6 No cross-grant. This document grants nothing in material
-        licensed under the Sibling Instrument, and the Sibling Instrument
-        grants nothing in this Material. The only thing they share is the
-        exclusion core and the evidence on which it is enforced.
+    18.6 No cross-grant. Material published under the SU edition is not
+        licensed under this edition, and material published under this
+        edition is not licensed under the SU edition; the Sibling
+        Instrument grants nothing in this Material. What the three share
+        is the exclusion core and the evidence on which it is enforced.
 
 ======================================================================
 PART VI — CONTRIBUTIONS, RECORDS, AND THE POLICY LAYER
@@ -926,7 +944,6 @@ PART VI — CONTRIBUTIONS, RECORDS, AND THE POLICY LAYER
     21.3 The policy layer may add administrative detail. It may not narrow
         an exclusion, extend a grant, or create an obligation this
         document does not contain.
-
 ======================================================================
 PART VII — GNU AFFERO GENERAL PUBLIC LICENSE v3.0 (verbatim, unmodified)
 ======================================================================
@@ -1623,4 +1640,4 @@ PART VIII — GENERAL
          grants. A person who does not accept it holds no license and
          must not use the Material.
 
-                          END OF OXYAGPL-1.0, VERSION 1.0
+                          END OF OxygenAI-AGPL-1.0-SA, SOURCE-AVAILABLE EDITION, VERSION 1.0

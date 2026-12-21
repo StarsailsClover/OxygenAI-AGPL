@@ -1,13 +1,15 @@
-# OXYAGPL-1.0 — Charter Register
+# OxygenAI-AGPL-1.0 — Charter Register
 
-Per LICENSE §4B.3. This file is the public register of commercial charters
-issued under OXYAGPL-1.0. A charter that is not recorded here is not effective.
+Per Section 4B.3 of OxygenAI-AGPL-1.0 (both editions). This file is the public
+register of commercial charters issued under the Source-Available Edition
+(SA) and the Source-Unavailable Edition (SU). A charter that is not recorded
+here is not effective.
 
 **No charters issued as of 2026-12-21.**
 
-| Serial | Grantee | Scope (summary) | Issued | Digest |
-|---|---|---|---|---|
-| — | — | — | — | — |
+| Serial | Edition (SA / SU / both) | Grantee | Scope (summary) | Issued | Digest |
+|---|---|---|---|---|---|
+| — | — | — | — | — | — |
 
 ---
 

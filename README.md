@@ -1,68 +1,67 @@
-# OXYAGPL-1.0
+# OxygenAI-AGPL-1.0
 
-**Oxygen Protective License for Software, Works, and Source-Available Products.**
-Source-available. Strong copyleft for code. Reserved rights for prose. Commercial use by charter only. No training on any of it.
+**Oxygen Protective License for Software, Works, and Source-Available / Source-Unavailable Products.**
+One family, one exclusion core, two editions:
 
-OxygenAI Lab's own license, paired with [AGPLNA-3.1](https://github.com/StarsailsClover/AGPL-NoAnthropic). It is not OSI-approved open source and must not be described as such.
+| Edition | For | License text | SPDX identifier |
+|---|---|---|---|
+| **Source-Available (SA)** | Software published in source form (previously OXYAGPL-1.0) | [`source-available/LICENSE`](source-available/LICENSE) | `LicenseRef-OxygenAI-AGPL-1.0-SA` |
+| **Source-Unavailable (SU)** | Software distributed without source — binaries, apps, hosted services | [`source-unavailable/LICENSE`](source-unavailable/LICENSE) | `LicenseRef-OxygenAI-AGPL-1.0-SU` |
 
-- License text: [`LICENSE`](LICENSE)
-- Charter register: [`CHARTERS.md`](CHARTERS.md)
-- Brand file: [`brand/BRAND.md`](brand/BRAND.md)
-- Notices and addresses: [`NOTICE`](NOTICE)
-- Changelog: [`CHANGELOG.md`](CHANGELOG.md)
-- 中文说明: [`README.zh-CN.md`](README.zh-CN.md)
+Each edition governs the material published under it. Neither is OSI-approved open source. Both pair with [AGPLNA-3.1](https://github.com/StarsailsClover/AGPL-NoAnthropic): the three share the same excluded parties, evidence standard, and risk list, so one finding supports all of them.
+
+Shared files: [`CHARTERS.md`](CHARTERS.md) (charter register), [`brand/BRAND.md`](brand/BRAND.md), [`NOTICE`](NOTICE), [`CHANGELOG.md`](CHANGELOG.md). 中文说明见 [`README.zh-CN.md`](README.zh-CN.md).
 
 ---
 
-## Three asset classes, three regimes
+## Shared core (both editions)
 
-| Asset | Regime | Where |
-|---|---|---|
-| **Software** (code, weights, models) | AGPL-3.0 copyleft mechanics, conditioned on not being an Excluded Party and on no Access Event | Part II, §4–§7 |
-| **Written Works** (blog posts, essays, specs, AV) | All rights reserved, with a narrow grant: read, quote, link, personal copy, non-commercial verbatim redistribution, personal translation | Part III, §8–§11 |
-| **Source-Available Products** | Software visible in source form, with the exclusion, training ban, and machine-readable signs attached | §5.3, §11 |
+- **No training, by anyone.** Pretraining, post-training, fine-tuning, distillation, embedding, dataset or benchmark building, evaluation, red-teaming (Section 13). A written license is needed.
+- **Anthropic, PBC excluded.** Its affiliates, systems, successors, shells, conduits, research fronts, and the 12-month personnel tail get no rights (Section 12).
+- **No Claude-enabled environment.** Any conduit — agent, MCP server, browser extension, screenshot, clipboard, sync folder, shared filesystem, proxy — to an excluded system is an Access Event and falls outside every grant (Section 14).
+- **Commercial use by Charter only.** No selling, SaaS/API hosting, paid apps, bundling, white-label, OEM, ad- or subscription-funded deployment, or production deployment inside a business, whether or not a third party is charged. A Charter is a written instrument issued only after negotiation and agreement, carrying a serial number and digest, and entered in [`CHARTERS.md`](CHARTERS.md). Unregistered means not effective. No price list, no self-service, no obligation to grant (Section 4B).
+- **Written works** (blog posts, essays, specs, AV): all rights reserved, with a narrow grant — read, quote, link, personal copy, non-commercial verbatim redistribution, personal translation (Sections 8–11). Search engines and assistants may quote and cite in an answer with attribution; training on it is not allowed.
+- **Reproducible evidence and enforcement.** Provenance markers, temperature-0 probes, hash-chained access records, artifact identity; statistical indicia corroborative only. Two independent categories before any public claim (Section 15). DMCA §512(c)/(d)/(h), §1201/§1202, EU, UK, PRC equivalents (Section 16).
 
-The AGPL-3.0 text is reproduced verbatim in Part VII and is not edited.
+## Source-Available Edition (SA)
 
-## What is allowed
+The previous OXYAGPL-1.0, renamed. Software is published in source form under AGPL-3.0 copyleft mechanics, reproduced verbatim in its Part VII.
 
-- **Anyone, non-commercially:** run, modify, and convey the Software under AGPL terms — and, with the additional permission in §4A, ship it inside a closed-source product if you are an individual or non-profit organisation.
-- **Attribution condition (§4A.4):** display the Attribution Mark — the OxygenAI word mark, the double-ring device, and `Powered by OxygenAI` or `Includes software by OxygenAI Lab` — in the About screen, the README, and the store listing. The device comes in two files: white for dark surfaces, dark for light surfaces. No recolouring, no cropping.
-- **No confusion (§4A.5):** the mark may not be used as your product name, icon, package name, domain, or store title, and must not imply endorsement or partnership.
-- **No obfuscation (§4A.12):** the closed-source permission does not extend to obfuscated code — ZKM, control-flow flattening, string encryption, packing, virtualisation, dead-code insertion, or stripping the notices. Ordinary build steps (compilation, minification, ProGuard/R8 default, symbol stripping) are fine. Break §4A.12 and the closed-source permission ends; full copyleft applies.
-- **Quoting (§10):** a search engine or an AI assistant may quote and cite a Written Work in an answer to a user, if it shows the attribution package and a working canonical link, quotes only what the answer needs, and retains nothing afterwards for training.
+- **Anyone, non-commercially:** run, modify, convey under AGPL terms.
+- **Individuals and non-profits (§4A):** may ship the Software inside a closed-source product, provided they display the Attribution Mark (OxygenAI word mark, double-ring device, `Powered by OxygenAI` or `Includes software by OxygenAI Lab`) in the About screen, README, and store listing; create no confusion; and **do not obfuscate the code (§4A.12)** — ZKM and comparable tools, control-flow flattening, string encryption, packing, virtualisation, dead-code insertion, or stripping notices are prohibited. Ordinary build steps (compilation, minification, default ProGuard/R8, symbol stripping) are not obfuscation. Breach ends the closed-source permission; full copyleft applies.
+- **Anti-stripping:** the AGPL clause allowing recipients to delete "extra" terms is disapplied; disregard Part I and the grant is void from the first act — no fallback to plain AGPL-3.0.
 
-## What is not allowed
+## Source-Unavailable Edition (SU)
 
-- **Commercial use of any kind without a Charter (§4B).** Selling, SaaS/API hosting, paid apps, bundling, white-label, OEM, advertising- or subscription-funded deployment, paid support tied to the material, and deployment inside a business's production systems — even without charging a third party. Labelling it "internal", "non-profit", "community", or "research" does not change the answer.
-- **A Charter (§4B.3):** a written instrument issued by the Licensor after negotiation — no price list, no self-service, no click-through. It must carry a serial number and digest, be authenticated, and be entered in [`CHARTERS.md`](CHARTERS.md). **Unregistered charters are not effective.**
-- **Training on anything here (§13):** pretraining, post-training, fine-tuning, distillation, embedding, dataset or benchmark building, evaluation, red-teaming — by anyone, not only Anthropic. A written license is required.
-- **Anthropic, PBC and its affiliates, systems, and risk-associated entities (§12):** no rights at all. Entity piercing covers successors, shells, conduits, research fronts, and people who had access within the last 12 months.
-- **Access through a Claude-enabled environment (§14):** any conduit — agent, MCP server, browser extension, screenshot, clipboard, sync folder, shared filesystem, proxy — is an Access Event, and falls outside every grant.
+For products whose source is not published — desktop or mobile binaries, firmware, hosted services. Not AGPL-based: there is no source to deliver and no copyleft.
 
-## Enforcement
+- **Qualifying Users (§4A):** natural persons and non-profit organisations may install, run, and use the Software for personal, non-commercial purposes; may access a hosted deployment; may share unmodified, complete copies free of charge with the notices and Attribution Mark intact. No right to modify, repackage, or extract source.
+- **Attribution and no confusion (§4A.3–4A.5):** the Attribution Mark stays visible; the mark may not become a product name, icon, package, domain, or imply endorsement.
+- **No wrapping, no circumvention (§4A.6):** no rebranding or repackaging; no ZKM-type obfuscation to conceal origin; no tampering with licence checks, signatures, watermarks, or protection measures; no reverse engineering except where mandatory law expressly allows it. (The Licensor's own obfuscation before distribution is unaffected.)
+- **Outputs (§4.6):** results you generate from your own inputs may be used for your own non-commercial purpose; no right to the Software itself, and no licence to commercial use or training use of outputs.
+- **No fallback (§7):** on breach the grant is void from the first act; the Software does not fall back to AGPL-3.0, any open source licence, or an implied licence.
 
-Reproducible evidence (§15): provenance markers, deterministic probes at temperature 0, timestamped access records, artifact identity, statistical indicia as corroboration only. A published reproducer raises a rebuttable presumption; the other side has 30 days to answer; two independent evidence categories are required before any public claim. Remedies (§16): DMCA §512(c)/(d), §512(h) subpoena, §1201/§1202, and equivalents in the EU, the UK, and the PRC. §512(f) applies to the Licensor too.
+## Interoperability
 
-Anti-stripping (§6.2 + §7): the AGPL clause that lets a recipient delete "extra" terms is disapplied, and if Part I is disregarded the grant is void from the first act — there is no fallback to plain AGPL-3.0.
+SA, SU, and AGPLNA-3.1 are a division of labour, not stacked conditions: each governs material published under its own instrument; one evidence package supports all; a recovery under one bars a second recovery for the same act (§18).
 
-## Interoperability with AGPLNA-3.1
+## How to use
 
-Shared exclusion core, shared evidence standard, shared risk list (published with AGPLNA). The two are a division of labour, not stacked conditions: one finding supports both; one recovery bar the other (§18).
-
-## How to use it
-
-Copy `LICENSE`, `NOTICE`, `CHARTERS.md`, and `brand/` into your repository. Put this in each source file or in the manifest:
+Copy the edition's `LICENSE`, plus `NOTICE`, `CHARTERS.md`, and `brand/`. Header for SA material:
 
 ```
-SPDX-License-Identifier: LicenseRef-OXYAGPL-1.0
+SPDX-License-Identifier: LicenseRef-OxygenAI-AGPL-1.0-SA
 Copyright (c) <year> OxygenAI Lab / StarsailsClover. All rights reserved except as granted in LICENSE.
 ```
 
-Display the signs of §5.3 and §11: `tdm-reservation: 1`, a `tdm-policy` reference pointing at the shared policy, and the reserved-rights string beside the copyright line. The designated address for notices is in `NOTICE`.
+For SU material, put the SU identifier in package manifests, About screens, and documentation:
+
+```
+SPDX-License-Identifier: LicenseRef-OxygenAI-AGPL-1.0-SU
+```
+
+Display the signs of §5.3 (SA) / §5.1 (SU): `tdm-reservation: 1`, a `tdm-policy` reference pointing at the shared policy layer, and the reserved-rights string. The designated address for notices is in `NOTICE`.
 
 ## Status
 
-Stable text, versioned. Not counsel-reviewed and not tested in court. "Not counsel-reviewed" does not mean legally inert: copyright exists on fixation and a copyright holder may license on any terms it chooses. A lawyer changes whether a term survives an attack, not whether the grant exists. See `CHANGELOG.md` for revisions.
-
-Trademark registration is being pursued in the People's Republic of China and through the Madrid System; no registration is claimed as of this revision.
+Stable text, versioned. Not counsel-reviewed and not tested in court. Copyright exists on fixation and a holder may license on any terms it chooses; a lawyer changes whether a term survives an attack, not whether the grant exists. Trademark registration is being pursued in the People's Republic of China and through the Madrid System; no registration is claimed as of this revision.

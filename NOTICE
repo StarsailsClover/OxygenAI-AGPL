@@ -1,28 +1,30 @@
-OXYAGPL-1.0 — NOTICE
+OxygenAI-AGPL-1.0 — NOTICE
 
 Copyright (c) 2026 OxygenAI Lab / StarsailsClover. All rights reserved
-except as expressly granted in LICENSE.
+except as expressly granted in source-available/LICENSE (edition SA)
+or source-unavailable/LICENSE (edition SU).
 
-Designated address, for LICENSE §22.1:
+Designated address, for Section 22.1 of both editions:
 
   Notifications, charter negotiation requests, statements under §13.3,
   and legal process:
       huangjianzhe@oxygenai.top
 
-Machine-readable reservation of rights (LICENSE §5.3, §11.1):
+Machine-readable reservation of rights (SA §5.3, §11.1; SU §5.1, §11.1):
 
   tdm-reservation: 1
   tdm-policy: https://github.com/StarsailsClover/AGPL-NoAnthropic/blob/main/POLICY.md
-  SPDX-License-Identifier: LicenseRef-OXYAGPL-1.0
+  SPDX-License-Identifier: LicenseRef-OxygenAI-AGPL-1.0-SA  (Source-Available Edition)
+                            LicenseRef-OxygenAI-AGPL-1.0-SU  (Source-Unavailable Edition)
 
-Charter register (LICENSE §4B.3):
+Charter register (Section 4B.3 of both editions):
 
   CHARTERS.md
 
-Brand file (LICENSE §4A.10):
+Brand file (SA §4A.10; SU §4A.7):
 
   brand/BRAND.md, brand/OxygenAILogo-white.svg, brand/OxygenAILogo-dark.svg,
   brand/BRAND.sha256
 
 A copy in hand is not a commercial licence. Commercial use requires a
-charter issued by the Licensor after negotiation (LICENSE §4B).
+charter issued by the Licensor after negotiation (Section 4B).

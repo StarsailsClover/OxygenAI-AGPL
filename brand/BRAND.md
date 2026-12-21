@@ -1,11 +1,13 @@
 # OxygenAI Brand File
 
-Referenced by OXYAGPL-1.0 §4A.4 and §4A.10.
-Version 1.1 — 2026-12-21
+Referenced by OxygenAI-AGPL-1.0 Source-Available Edition §4A.4 and §4A.10,
+and by OxygenAI-AGPL-1.0 Source-Unavailable Edition §4A.3 and §4A.7.
+Version 1.2 — 2026-12-21
 
 This file governs the visual specification of the Attribution Mark. Where this
-file and §4A.4 of the license differ, this file governs the visual
-specification and §4A.4 governs the obligation.
+file and the attribution section of the license differ (SA §4A.4, SU §4A.3),
+this file governs the visual specification and that section governs the
+obligation.
 
 ---
 
@@ -22,10 +24,10 @@ same `d` attribute; only the fill differs.
 | Format | SVG, single `<path>`, `fill-rule="evenodd"`, no strokes, no filters, no comments | same |
 | Canvas | `viewBox="0 0 1280 1280"` | same |
 | Path count | 1 path, 6 closed subpaths | same |
-| SHA-256 | `3031a5bc9803b94dcd737435f6c8e51d21b52d0bf09fe2126c51b72a32c7107d` | `1a2da4e070c6934363b73ab006413fa29bac31a228cd44b7a6bf78bea50ffe75` |
+| SHA-256 | `a371e024f5258191adc0294f7aed6ab2e0fe88af27d61dc3a6c186c0826f730b` | `80980a6b1e5e281987513fa95b54961ed72691af65de80e212dbf20e9e1e3c9a` |
 
 The device is a double-ring form: an outer ovoid ring and inner ring cut by a
-crescent gap. It is the "double-ring device" of §4A.4.
+crescent gap. It is the "double-ring device" of the Attribution Mark (SA §4A.4, SU §4A.3).
 
 Both files carry the copyright notice, the SPDX identifier, and the trademark
 notice inside `<desc>` and `<metadata>`. That text is part of the file: do not
@@ -51,7 +53,7 @@ the whole palette.
 ## 3. Size and clear space
 
 - **Minimum height: 24 px** on screen, or 8 mm in print, whichever applies.
-  §4A.4 states the same floor; below it the ring gap closes visually.
+  the license states the same floor; below it the ring gap closes visually.
 - **Clear space: at least one quarter of the mark's height on every side.**
   No text, icon, border, or other mark may enter that zone.
 - Scale proportionally. Do not stretch, squash, skew, rotate, crop, or
@@ -59,32 +61,32 @@ the whole palette.
 
 ## 4. Required attribution strings
 
-Where §4A.4 requires the Attribution Mark, the string immediately adjacent to
+Where the license requires the Attribution Mark (SA §4A.4, SU §4A.3), the string immediately adjacent to
 the device must be, verbatim, one of:
 
 - `Powered by OxygenAI`
 - `Includes software by OxygenAI Lab`
 
-No other wording satisfies §4A.4. In headless products the string must appear
+No other wording satisfies the attribution section. In headless products the string must appear
 in the version output, in the help text, and in the README. The string takes
 the text colour of its own context; it need not match the device fill.
 
 ## 5. Prohibited uses
 
-As §4A.5 provides, the mark must not be used as or within a product name,
+As the no-confusion section provides (SA §4A.5, SU §4A.4), the mark must not be used as or within a product name,
 icon, package name, domain name, social handle, or store listing title; must
 not imply sponsorship, endorsement, certification, partnership, or
 affiliation; must not be used as a badge, button, or seal; and must not be
 registered as a trademark, domain, or application name. The full list is in
-§4A.5 and is not repeated here.
+that section and is not repeated here.
 
 ## 6. Verification
 
 ```sh
 sha256sum OxygenAILogo-white.svg OxygenAILogo-dark.svg
 # expect:
-# 3031a5bc9803b94dcd737435f6c8e51d21b52d0bf09fe2126c51b72a32c7107d  OxygenAILogo-white.svg
-# 1a2da4e070c6934363b73ab006413fa29bac31a228cd44b7a6bf78bea50ffe75  OxygenAILogo-dark.svg
+# a371e024f5258191adc0294f7aed6ab2e0fe88af27d61dc3a6c186c0826f730b  OxygenAILogo-white.svg
+# 80980a6b1e5e281987513fa95b54961ed72691af65de80e212dbf20e9e1e3c9a  OxygenAILogo-dark.svg
 ```
 
 The digests are also recorded in [`BRAND.sha256`](BRAND.sha256); check it
@@ -94,12 +96,16 @@ digest differs is not the published file.
 ## 7. Status of this file
 
 This file is published by the Licensor and licensed for reuse only as
-required to perform §4A.4. It is not itself a trademark registration; the
-trademark rights in the word mark and the device mark are asserted and
-reserved, and this file makes no statement as to registration in any
-jurisdiction.
+required to perform the attribution section (SA §4A.4, SU §4A.3). It is not
+itself a trademark registration; the trademark rights in the word mark and the
+device mark are asserted and reserved. Registration is being pursued in the
+People's Republic of China and through the Madrid System; no registration is
+claimed as of this revision.
 
 ## 8. Change log
+
+- **1.2 — 2026-12-21**: renamed to OxygenAI-AGPL-1.0 (SA and SU editions);
+  metadata in both SVGs updated and digests re-recorded.
 
 - **1.1 — 2026-12-21**: added `OxygenAILogo-dark.svg` for light surfaces;
   removed the editorial comment block from both SVGs; embedded copyright,

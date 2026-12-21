@@ -1,0 +1,962 @@
+OxygenAI-AGPL-1.0 — SOURCE-UNAVAILABLE EDITION
+Oxygen Protective License for Software, Works, and Source-Unavailable Products
+Version 1.0 (Source-Unavailable Edition, OxygenAI-AGPL-1.0-SU) — 2026-12-21
+SPDX-License-Identifier: LicenseRef-OxygenAI-AGPL-1.0-SU
+
+Copyright (c) 2026 OxygenAI Lab / StarsailsClover. All rights reserved
+except as expressly granted below.
+
+STRUCTURE
+
+  PART I     Scope, definitions, and the sibling instrument.
+  PART II    Software distributed without source: a proprietary,
+             conditional grant, with personal / non-commercial use and
+             charter-only commercial use.
+  PART III   Written works and other non-code material: reserved rights
+             with a narrow, defined grant.
+  PART IV    The exclusion and the training ban, shared with the family.
+  PART V     Interoperability with AGPLNA-3.1 and the Source-Available
+             Edition.
+  PART VI    Contributions, records, and the policy layer.
+  PART VII   General.
+
+COMPANION EDITION
+
+  OxygenAI-AGPL-1.0 has two editions under one family name and one
+  exclusion core: the Source-Available Edition (SA), for Software
+  published in source form; and this Source-Unavailable Edition (SU), for
+  Software distributed only in binary or hosted form. Each edition governs
+  the material published under it. See Section 18.
+
+REVISION HISTORY
+
+  rev.1  2026-12-21  First text of the Source-Unavailable Edition.
+
+WHAT THIS IS
+
+  Three asset classes of one lab, one exclusion core, two grant regimes:
+  a licence for code, reserved rights for prose. This is the
+  Source-Unavailable Edition: the Software it governs is distributed
+  without source code — in binary form, or only as a hosted service.
+
+  This instrument is one of a family of three: this edition (SU), the
+  Source-Available Edition (SA, OxygenAI-AGPL-1.0-SA), and AGPLNA-3.1.
+  They share the same excluded parties, the same evidence standard, and
+  the same risk list, so that one finding supports all three. See
+  PART V.
+
+  Software under this edition is licensed, not sold. A Qualifying User
+  may use it, and share unmodified copies, for personal and
+  non-commercial purposes, carrying the Attribution Mark and without
+  confusion, wrapping, or circumvention (Section 4A). There is no source
+  to close and no additional permission to lose: the grant itself ends
+  on breach, and the Software does not fall back to AGPL or to any other
+  open source license.
+
+  Commercial use is reserved. No form of commercial use is licensed
+  except under a Charter (Section 4B): a written instrument issued by the
+  Licensor with a serial number and a digest, obtainable only by
+  negotiation and agreement, and recorded in a public register. A copy in
+  hand is not a commercial licence.
+
+  The line this license draws is the same as in the SA edition: reading,
+  quoting, citing, and answering a user's question from this material are
+  permitted with attribution; ingesting, training, distilling, and
+  building datasets or indexes from it are not. A license cannot
+  physically prevent training. What it does is convert training into
+  infringement, which is what makes platform takedown, subpoena, and
+  statutory damages available.
+
+  The English text controls. Any translation is for convenience only.
+
+======================================================================
+PART I — SCOPE, DEFINITIONS, AND THE SIBLING INSTRUMENT
+======================================================================
+
+1. ASSET CLASSES.
+
+   1.1 This license governs three classes of material, distinguished
+       because a single grant regime cannot serve all three:
+
+       (a) "Software" — object code, binaries, firmware, models,
+           weights, packaged assets, and build outputs distributed
+           without source, together with their documentation insofar as
+           it is distributed with them. Governed by PART II.
+
+       (b) "Written Works" — articles, essays, blog posts, notes,
+           research write-ups, specifications, translations, and
+           audio-visual material. Governed by PART III.
+
+       (c) "Source-Unavailable Products" — Software that is published
+           without source code, in binary or object form or only as a
+           hosted service, together with any related service operated
+           from it. Governed by PART II, and additionally by Section 5.
+
+   1.2 "Material" means any of the three classes, and every copy,
+       excerpt, translation, adaptation, embedding, index, or summary of
+       them.
+
+   1.3 Where a single repository or page mixes classes, this license
+       applies class by class to the material concerned.
+
+   1.4 Other material. The Source-Available Edition (OxygenAI-AGPL-1.0-SA)
+       governs Software published in source form, and AGPLNA-3.1 governs
+       the material published under it. This edition grants nothing in
+       that material, and they grant nothing in this Material; see
+       Section 18.6.
+
+2. DEFINITIONS.
+
+   2.1 "Licensor" means the copyright holder named above and any
+       successor in title.
+
+   2.2 "Excluded Party" has the meaning given in Section 12.
+
+   2.3 "Training Use" means any of: pretraining, continued pretraining,
+       post-training, fine-tuning, reinforcement learning, distillation,
+       synthetic-data generation, embedding or vectorisation for
+       retrieval, dataset construction, benchmark construction,
+       evaluation, red-teaming, or capability elicitation, in each case
+       where the Material is an input, a target, or a source of signal.
+
+   2.4 "Ingestion" means any systematic collection or storage of the
+       Material for a purpose within Section 2.3, including crawling,
+       scraping, mirroring, feed harvesting, and agentic retrieval that
+       persists what it reads.
+
+   2.5 "Attribution Package" means, together: the author name, the title
+       of the piece, the canonical URL, and the notice required by
+       Section 11.2, preserved without alteration and displayed adjacent
+       to the Material or to the excerpt of it. Where the reproduction
+       occurs in a product, an application, or a service interface, the
+       Attribution Mark of Section 4A.3 forms part of the package.
+
+   2.6 "Access Event" has the meaning given in Section 14.
+
+   2.7 "Sibling Instrument" means AGPLNA-3.1, published at
+       <https://github.com/StarsailsClover/AGPL-NoAnthropic>, whose
+       excluded-party definition, evidence standard, and risk list this
+       license shares. Section 18 states the relationship.
+
+   2.8 "Attribution Mark" means, together: the "OxygenAI" word mark, the
+       double-ring device mark, and the attribution string prescribed by
+       Section 4A.3, in the form published in the brand file referenced
+       in Section 4A.7.
+
+   2.9 "Commercial Use" means any use of the Material, or of a product
+       that contains or is derived from it, that is carried out by or for
+       a commercial purpose. It includes, without limitation: selling,
+       licensing, renting, or otherwise conveying the Material or a
+       product for money or money's worth; offering it as, or as part
+       of, a hosted or managed service, SaaS, API, or paid application;
+       bundling it into a paid product, kit, or distribution; white-label
+       or OEM distribution; paid support, consulting, integration, or
+       training that is contingent on the Material; advertising- or
+       subscription-funded deployment; and deployment inside the
+       production systems of an undertaking, whether or not a charge is
+       made to a third party. A use is a Commercial Use regardless of
+       whether it is described as internal, non-profit, community, or
+       research, if it serves a commercial purpose of an undertaking.
+
+   2.10 "Charter" (commercial charter, 特许文件) means a written
+       instrument issued by the Licensor to a named party, bearing a
+       serial number and a digest of its own text, stating the scope of
+       commercial rights granted, and entered in the Charter Register
+       under Section 4B.3. A Charter is the only form in which a
+       commercial licence under this document is granted.
+
+   2.11 "Charter Register" means the public list of issued Charters
+       maintained at the location stated in Section 4B.3, recording for
+       each Charter its serial number, the grantee, the scope in summary,
+       the date of issue, and the digest of the instrument.
+
+   2.12 "Outputs" means text, files, images, or other results generated
+       by the Software from your own inputs in the course of your use.
+
+3. RESERVATION.
+
+   3.1 All rights not expressly granted are reserved. Nothing in this
+       license grants any right to train on, ingest, or evaluate the
+       Material, and no such right may be implied from publication, from
+       the absence of technical protection, or from the availability of
+       the Material under another license.
+
+   3.2 No Commercial Use is granted except by a Charter under
+       Section 4B. All commercial rights are reserved to the Licensor.
+
+   3.3 No license is granted to any Excluded Party under any class.
+
+======================================================================
+PART II — SOURCE-UNAVAILABLE PRODUCTS
+======================================================================
+
+4. GRANT FOR SOURCE-UNAVAILABLE PRODUCTS.
+
+   4.1 What this Part covers. This Part governs Software published under
+       this edition, which is distributed without source code — in binary
+       or object form, or only as a hosted service operated by or for the
+       Licensor ("Source-Unavailable Products").
+
+   4.2 Conditional grant. Subject to Sections 4.3 to 4.5 and to Sections
+       12 to 17, the Licensor grants a worldwide, royalty-free,
+       non-exclusive, non-transferable license, for the term of the
+       Licensor's copyright, to: (a) install and run the Software; (b)
+       access and use a hosted deployment of it; and (c) make copies of
+       the Software and its documentation for backup and private study —
+       in each case for a personal, non-commercial purpose under
+       Section 4A, or for a Commercial Use covered by a Charter under
+       Section 4B.
+
+   4.3 Three conditions. The grant exists only while (a) you are not an
+       Excluded Party; (b) no Access Event has occurred or is occurring
+       between the Software and an Excluded System; and (c) your use is
+       either a non-commercial use under Section 4A or a Commercial Use
+       under an effective Charter under Section 4B. If any condition
+       fails, no grant exists; an act done in reliance on one is
+       infringement from its first moment, not a breach.
+
+   4.4 No source is delivered. No source code, and no right to obtain
+       source code, is granted or arises under this edition. Nothing in
+       this document obliges the Licensor to publish the source, to
+       license it under any other terms, or to offer the Software under
+       AGPL-3.0 or any other open source license.
+
+   4.5 Training is not a licensed use. Section 13 applies to the Software
+       in the same terms as to Written Works. A right to run or access
+       the Software does not carry any right to ingest it, or its Outputs,
+       into a model, a dataset, or an index.
+
+   4.6 Outputs. Text, files, or other results that you generate by using
+       the Software from your own inputs ("Outputs") may be used by you
+       for your own non-commercial purpose, and the Licensor claims no
+       ownership in them for that purpose. This Section grants no right
+       to any part of the Software, to its documentation, or to any
+       pre-existing material reproduced in Outputs, and licenses neither
+       Commercial Use nor Training Use of the Outputs.
+
+4A. PERSONAL AND NON-COMMERCIAL USE.
+
+   4A.1 Who qualifies. A "Qualifying User" under this edition is either:
+
+        (a) a natural person acting in their own name and not for, on
+            behalf of, or in the course of the business of any legal
+            entity; or
+
+        (b) an organisation that operates without a commercial purpose —
+            a registered non-profit, a school, a university, or a
+            research or community group — and that derives no revenue
+            from the product,
+
+        and that in either case uses the Software for a purpose yielding
+        no commercial advantage, including no sale, subscription,
+        advertising revenue, paid support, paid distribution, or internal
+        operation of a business.
+
+        A for-profit undertaking never qualifies. A natural person or
+        organisation ceases to qualify on the day it incorporates, takes
+        investment, charges for the product, or otherwise monetises it.
+
+   4A.2 What it permits. A Qualifying User may install, run, and use the
+        Software, and access a hosted deployment of it, for personal and
+        non-commercial purposes; may make copies for backup and private
+        study; and may convey unmodified, complete copies of the Software
+        to other persons free of charge, provided every copy carries this
+        document, the notices, and the Attribution Mark intact. No right
+        is granted to modify, adapt, translate, or create derivative
+        works from the Software, to extract the Software from a hosted
+        service, or to distribute a modified or repackaged version. No
+        right is granted to Training Use.
+
+   4A.3 Attribution. Every permitted copy, redistribution, public listing,
+        store page, About screen, and screenshot published by a licensee
+        must display the Attribution Mark: the "OxygenAI" word mark, the
+        double-ring device mark, and the exact string "Powered by
+        OxygenAI" or "Includes software by OxygenAI Lab". The device must
+        appear at no less than twenty-four pixels in height, in the
+        proportions and colours of the brand file (Section 4A.7). The
+        mark and the notices in the Software must not be removed, covered,
+        recoloured, cropped, animated, or recombined.
+
+   4A.4 No confusion. A Qualifying User must not:
+
+        (a) use "OxygenAI", "OxygenAI Lab", or the double-ring device as,
+            or as part of, the product's name, icon, package name, domain
+            name, social handle, or store listing title;
+
+        (b) state or imply sponsorship, endorsement, certification,
+            partnership, or affiliation;
+
+        (c) use the mark as a badge, button, or seal implying approval, or
+            place it so that it appears to be the product's own mark;
+
+        (d) register or apply to register any trademark, domain name, or
+            application name confusingly similar to the mark;
+
+        (e) remove, obscure, or subordinate any other person's attribution
+            so that the product appears to be original work; or
+
+        (f) continue to use the mark after this permission lapses.
+
+        "Confusingly similar" is assessed as to an ordinary user of the
+        same class of product, by likelihood of confusion as to source,
+        sponsorship, or affiliation.
+
+   4A.5 Limited trade mark licence. The Licensor grants a royalty-free,
+        non-exclusive, non-transferable, revocable licence to use the
+        Attribution Mark solely to perform Section 4A.3. No other use is
+        licensed; no sublicence may be granted; all goodwill in the mark
+        accrues to the Licensor; the licensee must not challenge the
+        mark. The licence terminates automatically with the permission in
+        this Section, and may be revoked on fifteen days' written notice
+        for a breach of Section 4A.3 or 4A.4.
+
+   4A.6 No wrapping and no circumvention. A licensee must not:
+
+        (a) wrap, repackage, re-key, rebrand, or present the Software as
+            its own product;
+
+        (b) obfuscate, encrypt, or transform the Software or any part of
+            it, including by Zelix KlassMaster (ZKM) or comparable
+            instruments, so as to conceal its origin, or strip or alter a
+            copyright notice, the SPDX identifier, or a provenance
+            marker;
+
+        (c) circumvent, disable, or tamper with a licensing check, digital
+            signature, feature gate, telemetry notice, watermark, or
+            other protection measure in the Software; or
+
+        (d) reverse engineer, decompile, or disassemble the Software,
+            except to the extent that applicable law expressly permits it
+            notwithstanding this limitation, and then only for the purpose
+            that law allows.
+
+        A breach of this Section ends the licence in Section 4.2 from the
+        day of the act; the Attribution Mark does not cure it. This
+        Section does not limit the Licensor's own right to obfuscate or
+        protect the Software before distribution.
+
+   4A.7 Brand file. The mark, its proportions, minimum sizes, clear
+        space, and colour values are published in the repository's
+        `brand/` directory, as `BRAND.md` together with
+        `OxygenAILogo-white.svg` (for dark backgrounds) and
+        `OxygenAILogo-dark.svg` (for light backgrounds), their digests
+        being recorded in `BRAND.sha256`. Where that file and this Section
+        differ, the file governs the visual specification and this Section
+        governs the obligation.
+
+   4A.8 Personal and non-transferable. This permission is personal to the
+        Qualifying User. A recipient of a copy acquires rights only as
+        stated in this document, subject to its conditions, and acquires
+        none if it is an Excluded Party.
+
+   4A.9 Record. A user relying on this Section must, on written request,
+        confirm in writing that it qualifies under Section 4A.1. A
+        refusal to confirm within thirty days ends the permission.
+
+4B. COMMERCIAL USE — CHARTER REQUIRED.
+
+   4B.1 Reserved. Every Commercial Use, as defined in Section 2.9, lies
+        outside every grant made by this document. No right to a
+        Commercial Use exists under Section 4, Section 4A, or Section 8,
+        and none arises from publication, from the absence of technical
+        protection, from possession of a copy, or from the availability
+        of the Material under another license.
+
+   4B.2 What counts. The definition in Section 2.9 is controlling; these
+        illustrations do not limit it. A Commercial Use includes:
+        charging for a product, a service, a subscription, or an API
+        built on the Material; operating a hosted service for paying or
+        business users; bundling the Material in a paid bundle, device,
+        or distribution channel; white-label or OEM redistribution;
+        advertising- or subscription-funded deployment; and running the
+        Material in the production systems of an undertaking. Whether a
+        use is a Commercial Use turns on whether it serves a commercial
+        purpose, not on the label the user puts on it.
+
+   4B.3 How a Charter is obtained. A Charter is issued only by the
+        Licensor, and only after the Licensor and the grantee have
+        negotiated and agreed the terms. There is no self-service route:
+        no price list, no click-through, no automatic grant, no
+        application form that creates an entitlement. A Charter is
+        effective only when it carries a serial number, states its
+        scope, is signed or otherwise authenticated by the Licensor, and
+        is entered in the Charter Register. The Charter Register is
+        published at
+        <https://github.com/StarsailsClover/OxygenAI-AGPL/blob/main/CHARTERS.md>
+        and in the `CHARTERS.md` file of this repository, which records
+        for each Charter the serial number, the grantee, the scope in
+        summary, the edition it covers, the issue date, and the digest of
+        the instrument. A Charter that is not registered is not effective.
+
+   4B.4 Required content. A Charter must, at a minimum, state: (a) the
+        serial number; (b) the legal name and jurisdiction of the
+        grantee; (c) the material or product covered and the edition; (d)
+        the permitted commercial uses and any excluded uses; (e) the
+        territorial scope; (f) the term and any renewal, and whether it is
+        exclusive (with the terms of exclusivity stated); (g) the fee or
+        other consideration; (h) which obligations of PART II, if any, are
+        waived for the grantee — the waiver being effective only to the
+        extent stated; (i) any right to use the Attribution Mark beyond
+        Section 4A.3; (j) limitations on sublicensing, assignment, and
+        transfer; (k) the licence version and the version of this
+        document to which it attaches; and (l) the consequence of breach.
+        A Charter grants nothing that this document does not permit the
+        Licensor to grant, and nothing in favour of an Excluded Party.
+
+   4B.5 No derivative right to a Charter. A Charter is personal to the
+        grantee named in it. It may not be sold, assigned, sublicensed,
+        or transferred except as the Charter itself expressly permits. A
+        recipient of a product or a copy acquires no commercial right by
+        receipt, and may not rely on another party's Charter.
+
+   4B.6 No charter, no licence. A Commercial Use carried out without an
+        effective Charter in force at the time is outside every grant in
+        this document and is an infringement of the Licensor's
+        copyright, not a breach of contract. It terminates any
+        non-commercial licence the party held, and no cure period of
+        Section 17.2 applies to it. The party must, on written demand,
+        cease the use, account for and pay the fees it would have owed,
+        and deliver up or destroy all copies and derivative material in
+        its control.
+
+   4B.7 Relation to Sections 4A and 8. Section 4A covers only a
+        Qualifying User acting non-commercially; it does not cover any
+        Commercial Use and is not enlarged by it. A party that has a
+        Charter does not thereby become a Qualifying User, and a
+        Qualifying User that begins a Commercial Use without a Charter
+        loses the benefit of Section 4A from that day. Section 8 governs
+        Written Works and is limited by this Section.
+
+   4B.8 No charity. The Licensor is under no obligation to grant a
+        Charter to any person, to grant one on any particular terms, or
+        to continue one after its term. Refusal is not a waiver of any
+        right, and the absence of a Charter in the Register does not
+        imply that none could be granted.
+
+   4B.9 Excluded Parties. No Charter may be granted to an Excluded
+        Party, and no Charter may be used to make the Material available
+        to one. PART IV applies to a Charter holder without change.
+
+5. SIGNS, ISOLATION, AND HOSTED DEPLOYMENT.
+
+   5.1 Machine-readable signs. Every permitted distribution and every
+       deployment must carry: `tdm-reservation: 1`; a `tdm-policy`
+       reference conforming to the W3C TDM Reservation Protocol; `ai.txt`
+       or equivalent agent directives; `robots.txt` rules naming known
+       excluded user agents; `SPDX-License-Identifier:
+       LicenseRef-OxygenAI-AGPL-1.0-SU` in package manifests, About
+       screens, and documentation; and the digest of the policy layer
+       version in force. Where the Software has no file headers, the
+       signs appear in the manifest and the documentation. Failure to
+       deploy these signs is not a defence for any person and grants no
+       rights.
+
+   5.2 Hosted deployment. Where the Software is offered as a hosted
+       service, this document governs access to and use of that service.
+       The instance presented to you counts as a copy for the purposes of
+       Section 4A and Section 14, and results delivered through the
+       service are Outputs under Section 4.6.
+
+   5.3 Isolation duty. A licensee that holds the Software in an
+       environment that could become excluded must, before and
+       throughout the use, verifiably disable every path described in
+       Section 14.3: terminate the process with confirmation, revoke
+       credentials and tokens, disconnect tool, agent, and remote-control
+       channels, apply egress rules where practical, and retain a signed
+       configuration attestation for twenty-four months. This duty binds
+       licensees only and does not bind hardware.
+
+6. ANTI-LAUNDERING AND ANTI-STRIPPING.
+
+   6.1 Conveying the Software, or any derivative, dataset, or weight,
+       under a license that omits the exclusion in PART IV is void, is
+       itself a violation, and grants no right to the recipient.
+
+   6.2 No licensee may invoke any other licence, terms, or agreement, or
+       any interpretation of this document, to remove, disapply, or read
+       down any part of it; an attempt to do so is itself a violation.
+       The Software is not offered under AGPL-3.0, under any other open
+       source licence, or under any implied licence, and nothing published
+       about it may be read as such an offer.
+
+   6.3 No person may convey the Software under a license that permits
+       Training Use, and no recipient acquires a right to Training Use by
+       receiving the Software from a third party.
+
+7. FAILSAFE.
+
+   If any provision of this document is held inapplicable, unenforceable,
+   void, or severable as to any person, or is disregarded by a licensee,
+   then as to that person: (a) the grant in Section 4 is void ab initio;
+   (b) the offer of any license under this document is withdrawn; (c) no
+   license is available independently, and none may be implied from
+   publication, possession of a copy, or the absence of technical
+   protection; and (d) remedies for infringement run from the first act.
+   The Software does not fall back to AGPL-3.0, to any other open source
+   license, or to any implied licence.
+
+======================================================================
+PART III — WRITTEN WORKS AND OTHER NON-CODE MATERIAL
+======================================================================
+
+8. GRANT FOR WRITTEN WORKS.
+
+   8.1 Reserved rights with a defined grant. The Licensor grants a
+       worldwide, royalty-free, perpetual license to:
+
+       (a) read, view, and listen to the Material;
+
+       (b) quote from it to the extent reasonably necessary for
+           commentary, criticism, reporting, review, scholarship, or
+           teaching, with the Attribution Package;
+
+       (c) link to it, and index it for search, subject to Section 11;
+
+       (d) make personal copies for private study, and print a copy for
+           personal use;
+
+       (e) redistribute an unaltered copy in full, non-commercially,
+           provided the Attribution Package and this license's notice
+           travel with it; and
+
+       (f) translate it for personal, non-published use.
+
+   8.2 Everything else is reserved. In particular, no right is granted to
+       republish in full, to republish in translation, to adapt into
+       another medium, to anthologise, to sell, to include in a paid
+       product, or to use in advertising.
+
+   8.3 Commercial use of Written Works is a Commercial Use and requires
+       a Charter under Section 4B. A Charter is obtainable only as that
+       Section provides: by negotiation, on terms the parties agree.
+       Nothing in this Section obliges the Licensor to grant one.
+
+9. PROHIBITED USES OF WRITTEN WORKS.
+
+   The following are not licensed, for any party, and are outside the
+   grant in Section 8:
+
+   (a) Training Use, as defined in Section 2.3, in respect of the
+       Material in whole or in part, including a single article, a
+       paragraph, a caption, or a translation;
+
+   (b) Ingestion, including persistent retrieval by an agent that stores
+       what it reads for later model use;
+
+   (c) construction of a dataset, corpus, benchmark, or evaluation set
+       that includes the Material;
+
+   (d) generation of synthetic material whose signal derives from the
+       Material;
+
+   (e) reproduction of the Material's substantive content in a
+       substitute that competes with it, including a summary service that
+       reproduces the article rather than pointing to it;
+
+   (f) removal, alteration, or concealment of the Attribution Package,
+       the license notice, or any provenance marker.
+
+10. PERMITTED CITATION AND ANSWERS.
+
+    10.1 A search engine, an aggregator, or an AI assistant may quote and
+         cite the Material in an answer to a user, on all of the
+         following conditions:
+
+         (a) the Attribution Package is displayed to the end user, with
+             the canonical URL as a working link;
+
+         (b) the Material is not retained beyond the session in a form
+             usable for Training Use;
+
+         (c) the quotation is limited to what the answer requires, and
+             does not reproduce the piece;
+
+         (d) the signs in Section 11 are honoured.
+
+    10.2 A use that satisfies Section 10.1 is licensed. A use that fails
+         any of (a) to (d) is outside the grant and is an Access Event if
+         an Excluded System is involved.
+
+    10.3 The distinction this Section draws is the point of the license:
+         being read and cited by a machine is permitted; being absorbed
+         by one is not.
+
+11. TECHNICAL SIGNS AND PROVENANCE.
+
+    11.1 Every page and feed must carry `tdm-reservation: 1` (as a meta
+         tag and in the HTTP headers where available), a `tdm-policy`
+         reference, `ai.txt` at the origin, `robots.txt` rules naming
+         known excluded user agents, a canonical URL, and a link to this
+         license.
+
+    11.2 Every page must display, or embed in machine-readable form, the
+         notice required by this license: the copyright line, the license
+         name and version, and the canonical URL.
+
+    11.3 The title, author, canonical URL, license notice, and any
+         provenance marker are Copyright Management Information. Removing
+         or concealing them, or distributing the Material with knowledge
+         that they have been removed, is a separate violation with its
+         own statutory damages, independent of this license.
+
+    11.4 The reservation in this Part is asserted as the machine-readable
+         opt-out from text and data mining under Article 4(3) of
+         Directive (EU) 2019/790 and equivalent provisions worldwide.
+
+======================================================================
+PART IV — THE EXCLUSION AND THE TRAINING BAN
+======================================================================
+
+12. EXCLUDED PARTIES.
+
+   12.1 "Excluded Party" means each of:
+
+        (a) Anthropic, PBC, its successors and assigns, and its
+            Affiliates, where "Affiliate" means an entity that controls,
+            is controlled by, or is under common control with it, control
+            meaning more than fifty percent of the voting interests or
+            the direct power to direct management or policies;
+
+        (b) any officer, director, employee, contractor, or agent when
+            acting for, on behalf of, or at the direction of an entity in
+            clause (a), and any natural person within the personnel tail
+            of Section 12.4;
+
+        (c) any Excluded System;
+
+        (d) any Risk-Associated Entity, and any person deemed to be an
+            Excluded Party under Section 12.3.
+
+   12.2 "Excluded System" means any crawler, scraper, ingestion or
+        training pipeline, evaluation harness, model, agent, assistant,
+        product, service, or automated system owned, operated, or
+        controlled by an entity in Section 12.1(a), or operating for its
+        benefit, including Claude, Claude Code, ClaudeBot, ClaudeBots,
+        Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, any
+        successor or internal research model, and any system that
+        retrieves the Material on behalf of, or forwards it to, any such
+        system.
+
+   12.3 "Risk-Associated Entity" means a legal person that is not already
+        within Section 12.1(a) and that satisfies any of the following,
+        on the basis of a written determination stating the clause and
+        the evidence tier:
+
+        (a) Anthropic, PBC or an Affiliate holds, directly or indirectly,
+            an equity or profit interest of ten percent or more in it, or
+            a board seat, board observer right, or veto right over it, or
+            it holds any of the foregoing in Anthropic, PBC or an
+            Affiliate;
+
+        (b) it supplies model inference, compute, data, distribution, or
+            funding to Anthropic, PBC or an Affiliate as a material and
+            continuing input, or receives the same, and an access path
+            exists from the Material to that party;
+
+        (c) a final and non-appealable finding, a binding admission, a
+            settlement, or a substantiated and reproducible public report
+            establishes that it used a source-available or published work
+            of the Licensor without authorization for Training Use;
+
+        (d) it is listed in the shared risk list under Section 21;
+
+        (e) it is a successor by merger, consolidation, asset transfer,
+            divisional spin-off, or insolvency of any entity above; or
+
+        (f) it engages, as an officer, director, or technical lead, a
+            natural person who within the preceding twelve months was
+            within Section 12.1(b) and had access to the Material.
+
+        Safe harbour. An entity within clause (a) or (b) ceases to be
+        excluded on that ground if it demonstrates, on a continuing
+        basis, an effective written information barrier, the absence of
+        any access path from the Material to the associated party, and a
+        written undertaking that neither it nor that party will receive
+        the Material.
+
+   12.4 "Personnel tail". A natural person within Section 12.1(b) who had
+        access to the Material remains within that clause for twelve
+        months after the engagement ends.
+
+   12.5 "Substance over form". A person is deemed an Excluded Party if it
+        is a successor of one, is formed or funded or directed
+        principally to relay the Material to one, acts as a conduit,
+        escrow, intermediary, contractor, or research front for one, is a
+        shell or nominee or alter ego of one, or fails within thirty days
+        of written request to demonstrate the absence of an access path
+        where Section 12.3(a) or (b) applies.
+
+13. TRAINING BAN.
+
+    13.1 No party, excluded or not, holds a license for Training Use of
+         the Material. A party that wishes to train on it must obtain a
+         written license from the Licensor.
+
+    13.2 This Section does not limit the grant in Section 4 as to
+         running, accessing, or using the Software. It removes one use —
+         training — from every grant in this document.
+
+    13.3 A party that has trained on the Material before the date of this
+         license holds no right to retain or to continue that use, and
+         must, on written request, state whether the Material was used
+         and cease the use.
+
+14. ACCESS EVENT AND ENVIRONMENTS.
+
+    14.1 "Access Event" means any of the following, directly or through
+         an intermediary, agent, tool or MCP server, plugin, browser
+         extension, screen-capture or remote-control channel, clipboard,
+         sync folder, shared filesystem, proxy, or other conduit:
+
+         (a) transmitting, exposing, streaming, syncing, or otherwise
+             making the Material, or any copy, fragment, embedding,
+             index, or summary of it, available to an Excluded Party;
+
+         (b) causing, permitting, or failing to prevent an Excluded
+             System from reading, retrieving, executing, summarising,
+             embedding, vectorising, indexing, caching, or otherwise
+             acting upon the Material; or
+
+         (c) performing an act described in Section 9, 13, or 14.4 while
+             the Material is held in, produced in, or routed through an
+             excluded environment.
+
+    14.2 An Access Event begins when the Material, or a channel capable of
+         carrying it, reaches the excluded system or environment, and
+         continues while it is retained there.
+
+    14.3 "Excluded environment" means a computing environment that, at the
+         time of the act, has an excluded system installed, running,
+         scheduled, preloaded, or invocable; grants one standing or
+         on-demand remote access, control, or data egress; is enrolled in
+         or provisioned from a management profile that installs one;
+         routes the Material through a proxy or relay operated by or for
+         an Excluded Party; or is used by an Excluded Party to hold,
+         build, test, or interact with the Material. Mere public network
+         reachability of a third party's website does not by itself make
+         an environment excluded.
+
+    14.4 "Contaminated Artifact". An output, summary, embedding, index,
+         cache, dataset, checkpoint, or set of weights produced by or
+         passed through an excluded system while containing the Material
+         carries no license, may not be conveyed, published, deployed, or
+         used to train any model, and must be destroyed on cure.
+
+15. EVIDENCE.
+
+    15.1 "Reproducible Evidence" means evidence a third party can
+         independently re-derive from artifacts preserved and published
+         under cryptographic commitment — a SHA-256 digest with an RFC
+         3161 timestamp, a public append-only log entry, or equivalent
+         notarisation. The categories, and their limits, are those of the
+         Sibling Instrument: provenance markers including per-recipient
+         markers; deterministic extraction probes at temperature 0;
+         hash-chained access and registry records; artifact identity;
+         and behavioural or statistical indicia, which are corroborative
+         only and never sufficient alone.
+
+    15.2 A published reproducer raises a rebuttable presumption of use.
+         The identified party may rebut within thirty days by showing
+         independent derivation, pre-existing identical material,
+         coincidence supported by a quantified collision probability, or
+         that the reproducer is not reproducible.
+
+    15.3 Two independent categories are required before any public claim
+         or third-party notice. One category supports an internal finding
+         only.
+
+16. ENFORCEMENT.
+
+    16.1 Because Sections 4.3, 9, 13, and 14 place the described acts
+         outside the grant, those acts are copyright infringement and not
+         merely breach of contract. On Reproducible Evidence the Licensor
+         may serve notifications of claimed infringement under 17 U.S.C.
+         §512(c) and (d); seek a subpoena under §512(h); bring an action
+         including for statutory damages and for the remedies in §1202
+         and §1203, injunctive relief, delivery up, and disgorgement;
+         exercise equivalent rights under Directive 2001/29/EC and
+         Articles 4(3) and 17 of Directive (EU) 2019/790, the Copyright,
+         Designs and Patents Act 1988, the Copyright Law of the People's
+         Republic of China including the right of communication through
+         an information network, and the Berne Convention; and publish
+         the technical finding and the determination in the enforcement
+         register once two categories support it and the rebuttal period
+         has expired.
+
+    16.2 Every notice states a good-faith belief founded on the record in
+         Section 15. Nothing here authorises a notice known to be
+         materially misleading; 17 U.S.C. §512(f) and its equivalents
+         apply to every party, including the Licensor.
+
+    16.3 A party receiving notice must preserve all relevant logs,
+         artifacts, prompts, model identifiers, and configuration records
+         from the date of notice. Destruction after notice supports an
+         adverse inference. Remedies are cumulative, and delay or
+         selective enforcement is not a waiver.
+
+17. TERMINATION AND CURE.
+
+    17.1 A violation terminates the breaching party's rights
+         automatically, without affecting compliant downstream
+         recipients.
+
+    17.2 A licensee that is not an Excluded Party may cure an
+         unintentional breach within thirty days of the earlier of
+         discovery and written notice, by terminating the breach,
+         destroying exposed copies and every Contaminated Artifact,
+         certifying in writing, and cooperating to confirm remediation.
+
+         This Section does not operate as a cure for a Commercial Use
+         without a Charter; Section 4B.6 applies instead.
+
+    17.3 No cure is available for an Excluded Party, for an intentional
+         breach, for an Access Event procured deliberately, for Training
+         Use, for removal of a provenance marker, or for a Commercial Use
+         carried out without a Charter; Section 4B.6 governs the last.
+
+======================================================================
+PART V — INTEROPERABILITY WITH AGPLNA-3.1 AND THE COMPANION EDITION
+======================================================================
+
+18. THE FAMILY.
+
+    18.1 Shared core. This edition (SU), the Source-Available Edition
+        (SA, OxygenAI-AGPL-1.0-SA), and AGPLNA-3.1 are drafted as one
+        family. The excluded-party concept, the access-event trigger, the
+        evidence standard, and the risk list are intended to be read
+        identically in all three. A person excluded under any one is
+        excluded under all three, and a finding that satisfies one
+        instrument's evidence standard satisfies the others'.
+
+    18.2 Division of labour, not stacking. The three instruments are not
+        cumulative conditions on the same act. Where material is
+        distributed under this edition, this edition governs it; where
+        material is distributed under the SA edition, that edition governs
+        it; where material is distributed under the Sibling Instrument,
+        that instrument governs it. Nothing in one adds a condition to a
+        right granted by another.
+
+    18.3 Dual-distributed material. Where the same material is
+        distributed under this edition and under the Sibling Instrument,
+        this edition prevails, being the more specific instrument for
+        Oxygen material. A licensee that complies with this edition is not
+        additionally required to comply with the Sibling Instrument as to
+        that material.
+
+    18.4 One finding, one recovery. Evidence and determinations are
+        portable among the three instruments. Remedies are not duplicated:
+        a recovery under one bars a second recovery for the same act under
+        another.
+
+    18.5 Divergence. If a later revision of any instrument would narrow
+        the exclusion as applied to this Material, the version in force at
+        the time of the act governs, and Section 7 applies.
+
+    18.6 No cross-grant. Material published under the SA edition is not
+        licensed under this edition, and material published under this
+        edition is not licensed under the SA edition; the Sibling
+        Instrument grants nothing in this Material. What the three share
+        is the exclusion core and the evidence on which it is enforced.
+
+======================================================================
+PART VI — CONTRIBUTIONS, RECORDS, AND THE POLICY LAYER
+======================================================================
+
+19. CONTRIBUTIONS.
+
+    19.1 A person who submits a contribution intended for inclusion
+         grants the Licensor a perpetual, worldwide, royalty-free,
+         irrevocable license to use, reproduce, modify, convey,
+         sublicense, and relicense it under this document or under a
+         separate commercial license.
+
+    19.2 Each contribution must carry a provenance declaration stating
+         whether any part was generated, completed, refactored, reviewed,
+         or summarised with the assistance of an Excluded System, and
+         whether the development environment was an excluded environment.
+
+    19.3 The contributor warrants that the contribution is not a
+         Contaminated Artifact, does not incorporate material obtained
+         from an Excluded System, and does not infringe third-party
+         rights, and indemnifies the Licensor accordingly.
+
+    19.4 Each contributor grants the Licensor a perpetual, worldwide,
+         royalty-free, irrevocable patent licence to make, use, sell,
+         offer for sale, import, and otherwise exploit the contribution
+         and the Software, and agrees not to assert any patent right
+         against the Licensor or a downstream recipient in respect of
+         the contribution. To the extent permitted by law, moral rights
+         are waived as against the Licensor and downstream recipients.
+
+    19.5 The Licensor records each declaration, its date, and the
+         contribution digest, and retains the record for the life of the
+         copyright.
+
+20. RECORDS.
+
+    20.1 Registration. Statutory damages and fees in the United States
+         require registration under 17 U.S.C. §412 within the applicable
+         window, and a registration certificate is strong evidence of
+         ownership in the People's Republic of China. The Licensor
+         intends to register each asset class promptly after first
+         publication; nothing in this Section is a condition of any
+         license.
+
+    20.2 Evidence retention. Each evidence package is retained for seven
+         years from the finding, and its digest is published at the time
+         of preservation.
+
+    20.3 Marker register. Each provenance marker issued is registered with
+         the copy or recipient to which it was issued and the date, and
+         is not published before it is needed as evidence.
+
+21. POLICY LAYER.
+
+    21.1 The policy layer is shared with the Sibling Instrument and is
+        published at
+        <https://github.com/StarsailsClover/AGPL-NoAnthropic/blob/main/POLICY.md>.
+        It carries the risk list, the environment criteria, and the
+        provenance-marker specification.
+
+    21.2 Each revision is a signed, annotated tag stating a SHA-256
+        digest, and takes effect thirty days after publication. No
+        revision applies retroactively to a use completed in good faith
+        before it takes effect.
+
+    21.3 The policy layer may add administrative detail. It may not narrow
+        an exclusion, extend a grant, or create an obligation this
+        document does not contain.
+
+======================================================================
+PART VII — GENERAL
+======================================================================
+
+22. GENERAL.
+
+    22.1 Notices, including notifications under Section 16, rebuttals
+         under Sections 15.2 and 21, commercial licensing requests under
+         Section 8.3, and statements under Section 13.3, are served at
+         <huangjianzhe@oxygenai.top> and, for legal process, at the
+         address stated in the NOTICE file.
+
+    22.2 This document is the entire agreement between the Licensor and a
+         licensee as to the Material it governs. It creates no rights for
+         any non-party, except that a downstream recipient takes the
+         rights granted by Section 4 or Section 8 subject to this
+         document.
+
+    22.3 If a provision is unenforceable in a jurisdiction it is severed
+         there, subject to Section 7, and read down to the minimum scope
+         needed to give effect to its purpose.
+
+    22.4 Headings are for convenience. The English text controls.
+
+    22.5 This document licenses version 1.0 of OxygenAI-AGPL, Source-
+         Unavailable Edition, only. No "or any later version" option is
+         granted and none may be inferred.
+
+    22.6 A person may accept this document by exercising any right it
+         grants. A person who does not accept it holds no license and
+         must not use the Material.
+
+                          END OF OxygenAI-AGPL-1.0-SU, SOURCE-UNAVAILABLE EDITION, VERSION 1.0
